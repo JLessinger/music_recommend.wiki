@@ -4,3 +4,4 @@ TODO:
 
 update readme
 tests
+print last ID inserted on early exit (loader)
